@@ -1,0 +1,6 @@
+name: Auction
+version: '1.0-SNAPSHOT'
+main: ru.kozur.auction.Auction
+api-version: '1.16'
+commands:
+  ah: {}

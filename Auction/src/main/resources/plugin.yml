@@ -1,0 +1,6 @@
+name: Auction
+version: '${project.version}'
+main: ru.kozur.auction.Auction
+api-version: '1.16'
+commands:
+  ah: {}
